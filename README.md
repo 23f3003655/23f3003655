@@ -22,6 +22,15 @@ I'm a Data Science student at **IIT Madras (BS)**. I train machine learning mode
 
 ## 🚀 Featured Projects
 
+### 🌾 [KrishiConnect AI](https://github.com/23f3003655/KrishiConnect-AI)
+
+Warns farmers about likely crop diseases, in their own language. Built for the Syngenta Hackathon.
+
+- Predicts disease risk from weather forecasts with a machine learning model
+- Writes regional-language campaigns with Gemini and sends them as WhatsApp text and voice messages
+
+`Flask` `Vue.js` `scikit-learn` `Gemini API` `Twilio` `SQLite`
+
 ### 🧠 [Smart MCQ Solver](https://github.com/23f3003655/dl-genai-project-26-t2)
 
 Picks the most likely answers to multiple-choice questions and ranks the top three.
