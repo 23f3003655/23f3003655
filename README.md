@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=0EA5E9&center=true&vCenter=true&width=500&lines=Machine+Learning;Deep+Learning+and+NLP;Flask+and+Vue.js+Web+Apps" alt="Typing animation listing areas of work" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/abhishek-kumar-a25537376/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge)](https://abhishek-kumar-portfolio-zeta.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/abhishek-kumar-a25537376/)
 
 ![Profile views](https://komarev.com/ghpvc/?username=23f3003655&label=Profile%20views&color=0EA5E9&style=flat)
 
